@@ -63,3 +63,7 @@ Reference runtime: 3.45 seconds (single-threaded OpenBLAS, headless Matplotlib);
 ## Sources and disclosure
 
 Course-provided FAA_AEDT_data.csv and GMM with EM project description; see [AI disclosure](AI_DISCLOSURE.md). 
+
+## Automated reproduction
+
+[Reference reproduction CI](https://github.com/sayenooo/gmm-with-em-project/actions/workflows/reproduce.yml) runs four focused tests and replays the original 48-start experiment using Python 3.12, NumPy 2.2.6 and Matplotlib 3.10.8. The gate checks all 48 converged starts, K selected by AIC/BIC, strict convergence and agreement with the rounded reference table within 0.02 absolute units. No source dataset or individual predictions are uploaded as CI artifacts. Initial execution pending; this does not constitute external validation or a new research finding.
