@@ -4,6 +4,28 @@ Application of AI in Aerospace · Sejong University · Fall 2026
 
 Team: Maisha, Zhansaya, Chaewon
 
+## Project at a glance
+
+**Python · NumPy · Matplotlib · Statistical machine learning**
+
+A reproducible, from-scratch implementation of Gaussian mixture modeling with Expectation-Maximization. The team compares model complexity, likelihood convergence and sensitivity to initialization on a two-feature dataset.
+
+| Dataset | Experimental design | Main finding |
+| --- | --- | --- |
+| 1,000 observations | 4 mixture sizes × 12 initializations | BIC selects 3 components; AIC selects 5 |
+
+```mermaid
+flowchart LR
+    A[Input data] --> B[Initialize parameters]
+    B --> C[E-step: responsibilities]
+    C --> D[M-step: update parameters]
+    D --> E{Converged?}
+    E -->|No| C
+    E -->|Yes| F[Compare AIC and BIC]
+```
+
+**Project type:** academic team implementation; the results are project-level outcomes.
+
 ## Run
 
 Python 3.10 or later.
