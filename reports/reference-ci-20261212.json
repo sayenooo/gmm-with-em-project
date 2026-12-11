@@ -1,0 +1,11 @@
+{
+  "scope": "Reference replay on course CSV, not external validation",
+  "numpy": "2.2.6",
+  "converged_starts": 48,
+  "best_aic_k": 5,
+  "best_bic_k": 3,
+  "max_absolute_reference_difference": 0.004707700534709147,
+  "run_id": 48834522386,
+  "job_id": 150157539645,
+  "revision": "08bf92af2b978e8e03c3e087f4a2cfaf434ed9ee"
+}
