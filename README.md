@@ -1,5 +1,7 @@
 # Gaussian Mixture Model with EM
 
+![Project overview — Gaussian Mixture Models](docs/portfolio-cover.svg)
+
 Application of AI in Aerospace · Sejong University · Fall 2026
 
 Team: Maisha, Zhansaya, Chaewon
